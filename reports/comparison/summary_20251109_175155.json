@@ -1,0 +1,534 @@
+{
+  "generated_at": "20251109_175155",
+  "num_items": 1,
+  "items": [
+    {
+      "id": 1,
+      "query": "고장 예지 및 데이터 처리에 적용되는 기법은 무엇인가?",
+      "ground_truth": "SVM, DNN, Autoencoder, DT-CNN 이 있다.",
+      "naive": {
+        "answer": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, ANN이 있다.",
+        "scores": {
+          "completeness": 0.5,
+          "usefulness": 0.25,
+          "clarity": 0.562,
+          "relevance": 1.0,
+          "additional_value": 0.062,
+          "error_penalty": 0.65,
+          "final": 0.466
+        },
+        "explanations": {
+          "completeness": {
+            "metric": "completeness",
+            "score": 0.5,
+            "summary_en": "The answer covers half of the required techniques for fault prediction and data processing. It misses two key techniques from the ground truth.",
+            "summary_ko": "이 답변은 고장 예지 및 데이터 처리에 필요한 기법 중 절반을 포함하고 있습니다. 두 가지 주요 기법이 누락되었습니다.",
+            "root_cause": {
+              "main_factors_en": "The answer includes SVM and DNN but omits Autoencoder and DT-CNN, leading to a score of 0.5.",
+              "main_factors_ko": "답변은 SVM과 DNN을 포함하지만 Autoencoder와 DT-CNN을 생략하여 0.5 점수를 받았습니다.",
+              "facts_total": 4,
+              "facts_covered": 2,
+              "facts_missing": [
+                "Autoencoder",
+                "DT-CNN"
+              ],
+              "facts_covered_list": [
+                "SVM",
+                "DNN"
+              ]
+            },
+            "improvement_en": "To improve completeness, the answer should include all required techniques: Autoencoder and DT-CNN.",
+            "improvement_ko": "완전성을 높이기 위해 답변에는 모든 필요한 기법인 Autoencoder와 DT-CNN이 포함되어야 합니다.",
+            "drivers": [
+              {
+                "type": "negative",
+                "reason_en": "Missing key techniques reduces the completeness score.",
+                "reason_ko": "주요 기법이 누락되어 완전성 점수가 낮아집니다.",
+                "evidence": [
+                  {
+                    "ref": "GT(1)",
+                    "quote": "SVM, DNN, Autoencoder, DT-CNN 이 있다.",
+                    "interpretation_en": "This evidence shows the complete list of required techniques, highlighting what was omitted.",
+                    "interpretation_ko": "이 근거는 필요한 기법의 전체 목록을 보여주며 누락된 내용을 강조합니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "The score could have been higher if the answer included all four techniques.",
+            "confidence": 0.8
+          },
+          "usefulness": {
+            "metric": "usefulness",
+            "score": 0.25,
+            "summary_en": "The answer partially addresses the query but misses key techniques listed in the ground truth. It only mentions three out of four relevant techniques.",
+            "summary_ko": "답변은 질문에 부분적으로 답변하지만, 정답에 나열된 주요 기법을 놓치고 있습니다. 관련 기법 중 세 가지만 언급하고 있습니다.",
+            "root_cause": {
+              "main_factors_en": "The answer lacks one key technique (Autoencoder) from the ground truth, which significantly reduces its usefulness.",
+              "main_factors_ko": "답변이 정답에서 중요한 기법인 Autoencoder를 누락하여 유용성이 크게 감소했습니다.",
+              "facts_total": 4,
+              "facts_covered": 3,
+              "facts_missing": [
+                "Autoencoder"
+              ],
+              "facts_covered_list": [
+                "SVM",
+                "DNN",
+                "ANN"
+              ]
+            },
+            "improvement_en": "To improve the usefulness score, the answer should include all relevant techniques mentioned in the ground truth, specifically adding Autoencoder.",
+            "improvement_ko": "유용성 점수를 높이기 위해 답변은 정답에 언급된 모든 관련 기법, 특히 Autoencoder를 추가해야 합니다.",
+            "drivers": [
+              {
+                "type": "negative",
+                "reason_en": "Missing a key technique reduces the overall usefulness.",
+                "reason_ko": "주요 기법이 누락되어 전체 유용성이 감소합니다.",
+                "evidence": [
+                  {
+                    "ref": "GT(1)",
+                    "quote": "SVM, DNN, Autoencoder, DT-CNN 이 있다.",
+                    "interpretation_en": "This evidence shows the complete list of techniques that should have been included.",
+                    "interpretation_ko": "이 근거는 포함되어야 할 기법의 전체 목록을 보여줍니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "The score could have been higher if the answer had included all four techniques.",
+            "confidence": 0.8
+          },
+          "clarity": {
+            "metric": "clarity",
+            "score": 0.562,
+            "summary_en": "The answer lacks clarity due to incomplete terminology and some ambiguity in the phrasing. It does not fully align with the ground truth.",
+            "summary_ko": "답변은 불완전한 용어와 일부 모호한 표현으로 인해 명확성이 부족합니다. 이는 정답과 완전히 일치하지 않습니다.",
+            "root_cause": {
+              "main_factors_en": "The main factors affecting the score are the incorrect terminology used (ANN instead of Autoencoder and DT-CNN) and the overall structure that lacks clarity.",
+              "main_factors_ko": "점수에 영향을 미친 주요 요인은 잘못된 용어 사용(ANN 대신 Autoencoder 및 DT-CNN)과 명확성이 부족한 전반적인 구조입니다.",
+              "facts_total": 4,
+              "facts_covered": 2,
+              "facts_missing": [
+                "Autoencoder",
+                "DT-CNN"
+              ],
+              "facts_covered_list": [
+                "SVM",
+                "DNN"
+              ]
+            },
+            "improvement_en": "To improve clarity, the answer should include all relevant techniques from the ground truth and use precise terminology.",
+            "improvement_ko": "명확성을 높이기 위해 답변은 정답에서 모든 관련 기법을 포함하고 정확한 용어를 사용해야 합니다.",
+            "drivers": [
+              {
+                "type": "negative",
+                "reason_en": "Incorrect terminology reduces clarity.",
+                "reason_ko": "잘못된 용어 사용이 명확성을 감소시킵니다.",
+                "evidence": [
+                  {
+                    "ref": "GT(1)",
+                    "quote": "SVM, DNN, Autoencoder, DT-CNN",
+                    "interpretation_en": "This evidence shows the correct techniques that should have been included for clarity.",
+                    "interpretation_ko": "이 근거는 명확성을 위해 포함되어야 할 올바른 기법을 보여줍니다."
+                  }
+                ]
+              },
+              {
+                "type": "negative",
+                "reason_en": "Ambiguity in phrasing affects understanding.",
+                "reason_ko": "표현의 모호성이 이해에 영향을 미칩니다.",
+                "evidence": [
+                  {
+                    "ref": "A(1)",
+                    "quote": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, ANN이 있다.",
+                    "interpretation_en": "The use of 'ANN' instead of 'Autoencoder' creates confusion.",
+                    "interpretation_ko": "'ANN'을 'Autoencoder' 대신 사용함으로써 혼란을 초래합니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "The score could have been higher if all techniques from the ground truth were mentioned.",
+            "confidence": 0.8
+          },
+          "relevance": {
+            "metric": "relevance",
+            "score": 1.0,
+            "summary_en": "The answer is fully relevant as it includes most of the techniques mentioned in the ground truth. It accurately addresses the query.",
+            "summary_ko": "답변은 사실에서 언급된 대부분의 기법을 포함하고 있어 완전히 관련성이 있습니다. 질문에 정확하게 답변하고 있습니다.",
+            "root_cause": {
+              "main_factors_en": "The answer includes SVM and DNN, which are part of the ground truth, demonstrating high relevance.",
+              "main_factors_ko": "답변은 사실에 포함된 SVM과 DNN을 포함하고 있어 높은 관련성을 보여줍니다.",
+              "facts_total": 4,
+              "facts_covered": 2,
+              "facts_missing": [
+                "Autoencoder",
+                "DT-CNN"
+              ],
+              "facts_covered_list": [
+                "SVM",
+                "DNN"
+              ]
+            },
+            "improvement_en": "To improve relevance, the answer should include all techniques listed in the ground truth, specifically Autoencoder and DT-CNN.",
+            "improvement_ko": "관련성을 높이기 위해 답변은 사실에 나열된 모든 기법, 특히 Autoencoder와 DT-CNN을 포함해야 합니다.",
+            "drivers": [
+              {
+                "type": "positive",
+                "reason_en": "The inclusion of SVM and DNN directly addresses the query.",
+                "reason_ko": "SVM과 DNN의 포함은 질문에 직접적으로 답변합니다.",
+                "evidence": [
+                  {
+                    "ref": "A(1)",
+                    "quote": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, ANN이 있다.",
+                    "interpretation_en": "This shows that the answer is relevant as it lists techniques related to the query.",
+                    "interpretation_ko": "이것은 답변이 질문과 관련된 기법을 나열하고 있어 관련성이 있음을 보여줍니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "The score could have been lower if the answer had omitted SVM or DNN.",
+            "confidence": 0.9
+          },
+          "additional_value": {
+            "metric": "additional_value",
+            "score": 0.062,
+            "summary_en": "The answer lacks coverage of all relevant techniques mentioned in the ground truth, resulting in a low score. It only partially addresses the query.",
+            "summary_ko": "답변이 정답에 언급된 모든 관련 기법을 포함하지 않아 낮은 점수를 받았습니다. 질문에 부분적으로만 답변하고 있습니다.",
+            "root_cause": {
+              "main_factors_en": "The answer includes SVM and DNN but misses Autoencoder and DT-CNN, leading to incomplete coverage.",
+              "main_factors_ko": "답변이 SVM과 DNN을 포함하지만 Autoencoder와 DT-CNN을 놓쳐서 불완전한 범위를 초래했습니다.",
+              "facts_total": 4,
+              "facts_covered": 2,
+              "facts_missing": [
+                "Autoencoder",
+                "DT-CNN"
+              ],
+              "facts_covered_list": [
+                "SVM",
+                "DNN"
+              ]
+            },
+            "improvement_en": "To improve the score, include all techniques listed in the ground truth, specifically Autoencoder and DT-CNN.",
+            "improvement_ko": "점수를 높이기 위해 정답에 나열된 모든 기법, 특히 Autoencoder와 DT-CNN을 포함해야 합니다.",
+            "drivers": [
+              {
+                "type": "negative",
+                "reason_en": "Missing key techniques from the ground truth.",
+                "reason_ko": "정답에서 주요 기법이 누락되었습니다.",
+                "evidence": [
+                  {
+                    "ref": "GT(1)",
+                    "quote": "SVM, DNN, Autoencoder, DT-CNN 이 있다.",
+                    "interpretation_en": "This evidence highlights the techniques that should have been included in the answer.",
+                    "interpretation_ko": "이 근거는 답변에 포함되어야 했던 기법들을 강조합니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "The score could have been higher if the answer had included all relevant techniques.",
+            "confidence": 0.8
+          },
+          "error_penalty": {
+            "metric": "error_penalty",
+            "score": 0.65,
+            "summary_en": "The answer partially covers the required techniques for fault prediction and data processing, missing one technique from the ground truth. This led to a moderate error penalty score.",
+            "summary_ko": "답변은 고장 예지 및 데이터 처리에 필요한 기법을 부분적으로 다루고 있으며, 정답에서 하나의 기법이 누락되었습니다. 이로 인해 중간 정도의 오류 패널티 점수를 받았습니다.",
+            "root_cause": {
+              "main_factors_en": "The main factors for the score include the omission of 'Autoencoder' and 'DT-CNN' from the answer, which are part of the ground truth.",
+              "main_factors_ko": "점수의 주요 요인은 답변에서 'Autoencoder'와 'DT-CNN'이 누락된 것으로, 이는 정답의 일부입니다.",
+              "facts_total": 4,
+              "facts_covered": 2,
+              "facts_missing": [
+                "Autoencoder",
+                "DT-CNN"
+              ],
+              "facts_covered_list": [
+                "SVM",
+                "DNN"
+              ]
+            },
+            "improvement_en": "To improve the score, the answer should include all techniques listed in the ground truth, specifically 'Autoencoder' and 'DT-CNN'.",
+            "improvement_ko": "점수를 개선하기 위해 답변은 정답에 나열된 모든 기법, 특히 'Autoencoder'와 'DT-CNN'을 포함해야 합니다.",
+            "drivers": [
+              {
+                "type": "negative",
+                "reason_en": "Omission of key techniques from the answer.",
+                "reason_ko": "답변에서 주요 기법이 누락되었습니다.",
+                "evidence": [
+                  {
+                    "ref": "GT(1)",
+                    "quote": "SVM, DNN, Autoencoder, DT-CNN 이 있다.",
+                    "interpretation_en": "This evidence highlights the techniques that should have been included in the answer.",
+                    "interpretation_ko": "이 근거는 답변에 포함되어야 했던 기법들을 강조합니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "The score could have been higher if the answer had included all techniques from the ground truth.",
+            "confidence": 0.8
+          }
+        }
+      },
+      "parser": {
+        "answer": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, Autoencoder, DT-CNN이 있다.",
+        "scores": {
+          "completeness": 1.0,
+          "usefulness": 0.25,
+          "clarity": 0.57,
+          "relevance": 1.0,
+          "additional_value": 0.062,
+          "error_penalty": 0.4,
+          "final": 0.536
+        },
+        "explanations": {
+          "completeness": {
+            "metric": "completeness",
+            "score": 1.0,
+            "summary_en": "The answer fully covers all required techniques for fault prediction and data processing. It includes SVM, DNN, Autoencoder, and DT-CNN as specified in the ground truth.",
+            "summary_ko": "답변은 고장 예지 및 데이터 처리에 필요한 모든 기법을 완전히 포함하고 있습니다. SVM, DNN, Autoencoder, DT-CNN이 모두 포함되어 있습니다.",
+            "root_cause": {
+              "main_factors_en": "The answer includes all required techniques listed in the ground truth, demonstrating complete coverage.",
+              "main_factors_ko": "답변은 정답에 나열된 모든 필수 기법을 포함하고 있어 완전한 커버리지를 보여줍니다.",
+              "facts_total": 4,
+              "facts_covered": 4,
+              "facts_missing": [],
+              "facts_covered_list": [
+                "SVM",
+                "DNN",
+                "Autoencoder",
+                "DT-CNN"
+              ]
+            },
+            "improvement_en": "No improvements are necessary as the answer is already complete.",
+            "improvement_ko": "답변이 이미 완전하므로 개선이 필요하지 않습니다.",
+            "drivers": [
+              {
+                "type": "positive",
+                "reason_en": "All required techniques are mentioned in the answer.",
+                "reason_ko": "답변에 모든 필수 기법이 언급되어 있습니다.",
+                "evidence": [
+                  {
+                    "ref": "A(1)",
+                    "quote": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, Autoencoder, DT-CNN이 있다.",
+                    "interpretation_en": "This evidence shows that the answer directly addresses the query with all necessary components.",
+                    "interpretation_ko": "이 근거는 답변이 모든 필요한 요소로 질문을 직접적으로 다루고 있음을 보여줍니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "There are no edge cases as the answer meets all completeness criteria.",
+            "confidence": 1.0
+          },
+          "usefulness": {
+            "metric": "usefulness",
+            "score": 0.25,
+            "summary_en": "The answer provides some relevant techniques but lacks completeness in coverage of the ground truth. Only a portion of the required techniques is mentioned.",
+            "summary_ko": "답변은 일부 관련 기법을 제공하지만, 정답의 완전성이 부족합니다. 필요한 기법 중 일부만 언급되었습니다.",
+            "root_cause": {
+              "main_factors_en": "The answer includes the correct techniques but does not cover all the required facts from the ground truth.",
+              "main_factors_ko": "답변은 올바른 기법을 포함하고 있지만, 정답에서 요구되는 모든 사실을 다루지 않습니다.",
+              "facts_total": 4,
+              "facts_covered": 4,
+              "facts_missing": [],
+              "facts_covered_list": [
+                "SVM",
+                "DNN",
+                "Autoencoder",
+                "DT-CNN"
+              ]
+            },
+            "improvement_en": "To improve the usefulness score, ensure that all relevant techniques are mentioned and provide additional context or examples.",
+            "improvement_ko": "유용성 점수를 높이기 위해 모든 관련 기법이 언급되도록 하고 추가적인 맥락이나 예시를 제공하세요.",
+            "drivers": [
+              {
+                "type": "positive",
+                "reason_en": "The answer correctly lists all the techniques mentioned in the ground truth.",
+                "reason_ko": "답변은 정답에 언급된 모든 기법을 올바르게 나열합니다.",
+                "evidence": [
+                  {
+                    "ref": "A(1)",
+                    "quote": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, Autoencoder, DT-CNN이 있다.",
+                    "interpretation_en": "This evidence shows that the answer is accurate and directly addresses the query.",
+                    "interpretation_ko": "이 근거는 답변이 정확하고 질문에 직접적으로 답하고 있음을 보여줍니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "The score could have been higher if the answer had provided more context or examples related to the techniques.",
+            "confidence": 0.8
+          },
+          "clarity": {
+            "metric": "clarity",
+            "score": 0.57,
+            "summary_en": "The answer is mostly clear but suffers from some readability and ambiguity issues. Terminology is mostly correct but could be more concise.",
+            "summary_ko": "답변은 대체로 명확하지만 가독성과 모호성 문제로 어려움이 있습니다. 용어는 대부분 정확하지만 더 간결할 수 있습니다.",
+            "root_cause": {
+              "main_factors_en": "The readability structure and ambiguity absence were the main factors affecting the score, leading to a lack of clarity.",
+              "main_factors_ko": "가독성 구조와 모호성 부재가 점수에 영향을 미친 주요 요인으로, 명확성이 부족했습니다.",
+              "facts_total": null,
+              "facts_covered": null,
+              "facts_missing": [],
+              "facts_covered_list": []
+            },
+            "improvement_en": "To improve clarity, the answer could be restructured for better readability and reduced ambiguity. Using simpler language and clearer formatting would help.",
+            "improvement_ko": "명확성을 높이기 위해 답변을 더 나은 가독성을 위해 재구성하고 모호성을 줄일 수 있습니다. 더 간단한 언어와 명확한 형식을 사용하는 것이 도움이 될 것입니다.",
+            "drivers": [
+              {
+                "type": "negative",
+                "reason_en": "The readability structure was low, affecting overall clarity.",
+                "reason_ko": "가독성 구조가 낮아 전체적인 명확성에 영향을 미쳤습니다.",
+                "evidence": [
+                  {
+                    "ref": "A(1)",
+                    "quote": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, Autoencoder, DT-CNN이 있다.",
+                    "interpretation_en": "While the answer lists the techniques, the structure could be improved for better flow.",
+                    "interpretation_ko": "답변이 기법을 나열하고 있지만, 더 나은 흐름을 위해 구조를 개선할 수 있습니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "The score could have been higher if the answer had a clearer structure and used simpler language.",
+            "confidence": 0.8
+          },
+          "relevance": {
+            "metric": "relevance",
+            "score": 1.0,
+            "summary_en": "The answer is fully relevant as it directly lists the techniques mentioned in the ground truth. It matches the query perfectly.",
+            "summary_ko": "답변은 지식의 진실과 일치하는 기법을 직접 나열하므로 완전히 관련성이 있습니다. 질문과 완벽하게 일치합니다.",
+            "root_cause": {
+              "main_factors_en": "The answer directly includes all techniques listed in the ground truth, ensuring full relevance.",
+              "main_factors_ko": "답변이 지식의 진실에 나열된 모든 기법을 직접 포함하고 있어 완전한 관련성을 보장합니다.",
+              "facts_total": 4,
+              "facts_covered": 4,
+              "facts_missing": [],
+              "facts_covered_list": [
+                "SVM",
+                "DNN",
+                "Autoencoder",
+                "DT-CNN"
+              ]
+            },
+            "improvement_en": "No improvements are necessary as the answer is already fully relevant.",
+            "improvement_ko": "답변이 이미 완전히 관련성이 있으므로 개선이 필요하지 않습니다.",
+            "drivers": [
+              {
+                "type": "positive",
+                "reason_en": "The answer lists all relevant techniques.",
+                "reason_ko": "답변이 모든 관련 기법을 나열합니다.",
+                "evidence": [
+                  {
+                    "ref": "A(1)",
+                    "quote": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, Autoencoder, DT-CNN이 있다.",
+                    "interpretation_en": "This evidence shows that the answer directly addresses the query with the correct techniques.",
+                    "interpretation_ko": "이 근거는 답변이 올바른 기법으로 질문을 직접 다루고 있음을 보여줍니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "There are no edge cases as the answer is fully relevant.",
+            "confidence": 1.0
+          },
+          "additional_value": {
+            "metric": "additional_value",
+            "score": 0.062,
+            "summary_en": "The answer provides the correct techniques for fault prediction and data processing but lacks additional insights or examples. The score reflects minimal additional value beyond the ground truth.",
+            "summary_ko": "답변은 고장 예지 및 데이터 처리에 대한 올바른 기법을 제공하지만 추가적인 통찰력이나 예시가 부족합니다. 점수는 진리 기반 이상의 추가 가치는 미미함을 반영합니다.",
+            "root_cause": {
+              "main_factors_en": "The answer directly repeats the ground truth without providing any novel insights, examples, or references.",
+              "main_factors_ko": "답변은 진리 기반을 직접 반복할 뿐, 새로운 통찰력, 예시 또는 참고 자료를 제공하지 않습니다.",
+              "facts_total": 4,
+              "facts_covered": 4,
+              "facts_missing": [],
+              "facts_covered_list": [
+                "SVM",
+                "DNN",
+                "Autoencoder",
+                "DT-CNN"
+              ]
+            },
+            "improvement_en": "To improve the score, the answer could include examples of how these techniques are applied or discuss their advantages and disadvantages.",
+            "improvement_ko": "점수를 개선하기 위해 답변은 이러한 기법들이 어떻게 적용되는지에 대한 예시를 포함하거나 장단점에 대해 논의할 수 있습니다.",
+            "drivers": [
+              {
+                "type": "negative",
+                "reason_en": "Lack of additional insights or examples.",
+                "reason_ko": "추가적인 통찰력이나 예시의 부족.",
+                "evidence": [
+                  {
+                    "ref": "A(1)",
+                    "quote": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, Autoencoder, DT-CNN이 있다.",
+                    "interpretation_en": "This evidence shows that the answer merely restates the ground truth without adding any new information.",
+                    "interpretation_ko": "이 근거는 답변이 진리 기반을 단순히 반복할 뿐, 새로운 정보를 추가하지 않음을 보여줍니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "The score could have been higher if the answer had included practical applications or comparisons of the techniques.",
+            "confidence": 0.8
+          },
+          "error_penalty": {
+            "metric": "error_penalty",
+            "score": 0.4,
+            "summary_en": "The answer correctly lists the techniques for fault prediction and data processing, but it lacks factual accuracy and has contradictions. This led to a significant error penalty.",
+            "summary_ko": "답변은 고장 예지 및 데이터 처리 기법을 올바르게 나열했지만, 사실 정확성이 부족하고 모순이 있습니다. 이로 인해 상당한 오류 패널티가 발생했습니다.",
+            "root_cause": {
+              "main_factors_en": "The main factors causing the score are the lack of factual accuracy and the presence of contradictions in the answer.",
+              "main_factors_ko": "점수에 영향을 미친 주요 요인은 사실 정확성이 부족하고 답변에 모순이 존재하는 것입니다.",
+              "facts_total": 4,
+              "facts_covered": 4,
+              "facts_missing": [],
+              "facts_covered_list": [
+                "SVM",
+                "DNN",
+                "Autoencoder",
+                "DT-CNN"
+              ]
+            },
+            "improvement_en": "To improve the metric, ensure that the answer is factually accurate and free from contradictions.",
+            "improvement_ko": "이 지표를 개선하기 위해서는 답변이 사실적으로 정확하고 모순이 없도록 해야 합니다.",
+            "drivers": [
+              {
+                "type": "positive",
+                "reason_en": "The answer includes all the techniques listed in the ground truth.",
+                "reason_ko": "답변은 정답에 나열된 모든 기법을 포함하고 있습니다.",
+                "evidence": [
+                  {
+                    "ref": "A(1)",
+                    "quote": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, Autoencoder, DT-CNN이 있다.",
+                    "interpretation_en": "This evidence shows that the answer correctly identifies the techniques, which is a positive aspect.",
+                    "interpretation_ko": "이 근거는 답변이 기법을 올바르게 식별하고 있음을 보여주며, 긍정적인 측면입니다."
+                  }
+                ]
+              },
+              {
+                "type": "negative",
+                "reason_en": "The answer has contradictions and lacks factual accuracy.",
+                "reason_ko": "답변에 모순이 있으며 사실 정확성이 부족합니다.",
+                "evidence": [
+                  {
+                    "ref": "GT(1)",
+                    "quote": "SVM, DNN, Autoencoder, DT-CNN 이 있다.",
+                    "interpretation_en": "The presence of contradictions affects the overall quality of the answer.",
+                    "interpretation_ko": "모순의 존재는 답변의 전반적인 품질에 영향을 미칩니다."
+                  }
+                ]
+              }
+            ],
+            "edge_cases": "The score could have been higher if the answer had been more concise and focused on factual accuracy without contradictions.",
+            "confidence": 0.7
+          }
+        }
+      },
+      "comparison": {
+        "delta": {
+          "completeness": 0.5,
+          "usefulness": 0.0,
+          "clarity": 0.007999999999999896,
+          "relevance": 0.0,
+          "additional_value": 0.0,
+          "error_penalty": -0.25,
+          "final": 0.07
+        },
+        "winner_final": "parser"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "generated_at": "20251109_200235",
+  "num_items": 1,
+  "items": [
+    {
+      "id": 1,
+      "query": "고장 예지 및 데이터 처리에 적용되는 기법은 무엇인가?",
+      "ground_truth": "SVM, DNN, Autoencoder, DT-CNN 이 있다.",
+      "naive": {
+        "answer": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, ANN이 있다.",
+        "scores": {
+          "completeness": NaN,
+          "usefulness": NaN,
+          "clarity": NaN,
+          "relevance": NaN,
+          "additional_value": NaN,
+          "key_claims_presence": NaN,
+          "final": NaN
+        },
+        "explanations": {}
+      },
+      "parser": {
+        "answer": "고장 예지 및 데이터 처리에 적용되는 기법은 SVM, DNN, Autoencoder, DT-CNN이 있다.",
+        "scores": {
+          "completeness": NaN,
+          "usefulness": NaN,
+          "clarity": NaN,
+          "relevance": NaN,
+          "additional_value": NaN,
+          "key_claims_presence": NaN,
+          "final": NaN
+        },
+        "explanations": {}
+      },
+      "comparison": {
+        "delta": {
+          "completeness": NaN,
+          "usefulness": NaN,
+          "clarity": NaN,
+          "relevance": NaN,
+          "additional_value": NaN,
+          "key_claims_presence": NaN,
+          "final": NaN
+        },
+        "winner_final": "tie_nan"
+      }
+    }
+  ]
+}
